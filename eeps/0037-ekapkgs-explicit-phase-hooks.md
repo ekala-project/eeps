@@ -2,7 +2,7 @@
 EEP: 37
 Title: Explicit Phase Hooks
 Author: jonringer
-Status: Provisional
+Status: Accepted
 Type: Standards Track
 Topic: Packaging
 Created: 2025-12-12
