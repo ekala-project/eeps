@@ -2,7 +2,7 @@
 Title: Allow for many variants to be exposed by a package
 Author: jonringer
 Discussions-To: 
-Status: Draft
+Status: Accepted
 Type: Standards Track
 Topic: Packaging
 Created: 2024-9-19
