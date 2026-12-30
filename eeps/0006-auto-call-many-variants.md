@@ -2,7 +2,7 @@
 Title: Auto call manyVariant packages to separate variant and dependency concerns
 Author: jonringer
 Discussions-To: https://github.com/jonringer/multiple-package-versions-proposal?
-Status: Draft
+Status: Accepted
 Type: Standards Track
 Topic: Packaging
 Created: 2024-9-22
