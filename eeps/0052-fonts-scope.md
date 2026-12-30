@@ -2,7 +2,7 @@
 EEP: 0052
 Title: A fonts.<font> package scope for ekapkgs
 Author: Jonathan Ringer
-Status: Draft
+Status: Accepted
 Type: Standards Track
 Topic: Packaging
 Created: 2026-12-26
