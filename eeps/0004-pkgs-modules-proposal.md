@@ -2,7 +2,7 @@
 Title: Allow for users to pass modules to pkgs.config
 Author: jonringer
 Discussions-To: https://github.com/jonringer/language-specific-config-overlays-proposal
-Status: Draft
+Status: Accepted
 Type: Standards Track
 Topic: Packaging
 Created: 2024-10-17
