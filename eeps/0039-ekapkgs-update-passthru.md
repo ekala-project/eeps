@@ -2,7 +2,7 @@
 EEP: 0039
 Title: Communicate ekapkgs-update policy through passthru
 Author: Jonathan Ringer
-Status: Draft
+Status: Accepted
 Type: Standards Track
 Topic: Packaging
 Created: 2026-05-03
