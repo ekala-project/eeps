@@ -2,7 +2,7 @@
 Title: Align file paths to the exposed attrs
 Author: jonringer
 Discussions-To: 
-Status: Draft
+Status: Accepted
 Type: Standards Track
 Repo: All poly repos
 Topic: Packaging
